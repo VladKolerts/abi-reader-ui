@@ -9,7 +9,7 @@ npm install
 npm start
 ```
 
-Open the URL printed by Vite (normally `http://localhost:5173`).
+Open the URL printed by Vite (normally `http://localhost:5173/abi-reader-ui/`).
 
 ## Features
 
